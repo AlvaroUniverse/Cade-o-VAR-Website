@@ -1,51 +1,72 @@
-<p align="center"><a href="" width="400" alt="Laravel Logo"></a></p>
+![logo-cade-o-var](https://github.com/AlvaroUniverse/Cade-o-VAR-Website/blob/fd77305c6541c420da30d8937358aa29ab5564c4/public/assets/images/cade_o_var_logotipo_completa.png)
 
-# Cadê o VAR?
+# O que é o <u>Cadê o VAR?</u>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+**"Cadê o VAR?"** é um site para ver as partidas de futebol que vai ter, que ocorreram e os que vai ter! Não fique por fora do que vai rolar com seu time de coração!
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<hr>
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+# Sumário
 
-## Learning Laravel
+- [**O QUE O SITE PODE FAZER?**](#o-que-site-pode-fazer?)
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- [**TECNOLOGIAS USADAS**](#tecnologias-usadas)
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- [**COMO COMEÇAR O PROJETO?**](#como-começar-o-projeto?)
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+    - [**INSTALAÇÕES E DEPENDÊNCIAS**](#instalações-e-dependências)
 
-## Agentic Development
+    - [**RODAR O PROJETO**](#rodar-o-projeto)
+<hr>
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+# O QUE O SITE PODE FAZER?
 
-```bash
-composer require laravel/boost --dev
+O site "Cadê o VAR?" é uma plataforma aonde você, torcedor, buscar o sei time favorito em diversos campeonatos, onde você poder ver:
 
-php artisan boost:install
-```
+- O resultado de um jogo que aconteceu
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+- Jogos que vão ocorrer hoje
 
-## Contributing
+- E jogos confirmados para mais tarde ou para os próximos dias
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+O site mostra além dos jogos e seus resultados as escalações dos times correspondente a partida que está ocorrendo.
 
-## Code of Conduct
+<hr>
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+# TECNOLOGIAS USADAS
 
-## Security Vulnerabilities
+Aqui está a lista de tecnologias que usamos no projeto, com foco principal nos frameworks:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- Laravel
 
-## License
+- Tailwind CSS
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<hr>
+
+# COMO COMEÇAR O PROJETO?
+
+## INSTALAÇÕES E DEPENDÊNCIAS
+
+Primeiro, algumas coisas que você precisar está instalado em sua máquina:
+
+- **[PHP](https://www.php.net/downloads.php) (Versão 8.5.8 +)**
+- **[Composer](https://getcomposer.org/download/) (Versão 2.9.5 +)**
+
+Com todas as dependências instaladas, clone este projeto com `git clone` em seu terminal, pós isso, entre dentro da pasta do projeto pelo seu terminal e vamos baixar as dependências do Composer e do Node.js com `npm`:
+
+- Para instalar as dependências de bibliotecas que são usadas pelo PHP que são gerenciados pelo Composer, digite no seu terminal `composer install` .
+
+- Para instalar as dependências dos Node.js do `npm`, digite no seu terminal `npm install` .
+
+## RODAR O PROJETO
+
+Para rodar o projeto, após instalar todas as dependências tanto do Composer, tanto do Node.js do `npm`, como o projeto utiliza o framework **Tailwind CSS**, utilizaremos 2 comandos:
+
+- Primeiro é de rodar a aplicação, utilize o comando no seu terminal `php artisan serve`.
+
+- Agora, é para rodar o vite para também rodar o Tailwind CSS, digite em outro aba ou outro terminal `npm run dev`.
+
+<hr>
+
+## Licença
+
