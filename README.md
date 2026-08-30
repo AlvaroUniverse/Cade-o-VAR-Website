@@ -1,4 +1,4 @@
-![logo-cade-o-var](https://github.com/AlvaroUniverse/Cade-o-VAR-Website/blob/fd77305c6541c420da30d8937358aa29ab5564c4/public/assets/images/cade_o_var_logotipo_completa.png)
+# [DESCONTINUADO O PROJETO!]
 
 # O que é o <u>Cadê o VAR?</u>
 
